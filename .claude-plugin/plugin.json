@@ -1,0 +1,13 @@
+{
+  "name": "model-router",
+  "version": "1.0.0",
+  "description": "Route Claude Code work to the cheapest capable model: Haiku for mechanical and shell work, Sonnet for research, Opus for engineering, Fable only on approval.",
+  "author": {
+    "name": "MajorasJack",
+    "url": "https://github.com/MajorasJack"
+  },
+  "homepage": "https://github.com/MajorasJack/claude-model-router",
+  "repository": "https://github.com/MajorasJack/claude-model-router",
+  "license": "MIT",
+  "keywords": ["subagents", "model-routing", "cost", "haiku", "sonnet", "opus", "fable", "delegation"]
+}

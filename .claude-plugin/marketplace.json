@@ -1,0 +1,15 @@
+{
+  "name": "majorasjack-plugins",
+  "description": "Claude Code plugins by MajorasJack",
+  "owner": {
+    "name": "MajorasJack",
+    "url": "https://github.com/MajorasJack"
+  },
+  "plugins": [
+    {
+      "name": "model-router",
+      "source": "./",
+      "description": "Route Claude Code work to the cheapest capable model: Haiku for mechanical and shell work, Sonnet for research, Opus for engineering, Fable only on approval."
+    }
+  ]
+}
